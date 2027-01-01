@@ -451,11 +451,7 @@ echo "NEXT_PUBLIC_API_URL=http://localhost:8080/api" > .env.local
 
 npm install
 npm run dev
-```
 
-> **Configuration note:** The commands above are local-development examples. Use your own secrets and database credentials. Do not commit `.env` files, production credentials or signing keys to source control.
-
----
 
 ## 09 — Environment configuration
 
