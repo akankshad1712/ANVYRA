@@ -56,11 +56,9 @@
 
 ## 01 — Product overview
 
-**ANVYRA** is a premium Indian fashion e-commerce platform built around a complete shopping journey: discovering products, managing a cart and wishlist, checking out, tracking orders and administering the catalogue.
+**ANVYRA** is a premium Indian fashion e-commerce platform built around a complete shopping journey: discovering products, managing a cart and wishlist, checking out, tracking orders, and administering the catalogue.
 
 The project connects a **Next.js 16 / React 19** frontend to a **Java 21 / Spring Boot 3.5** backend. PostgreSQL provides relational persistence, while Redis supports caching and token-related operations. The frontend and backend are deployed separately using Vercel and Render.
-
-
 
 ### Project snapshot
 
@@ -233,10 +231,6 @@ flowchart LR
 
 ## 04 — Feature map
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
 ### 🛍️ Catalogue and discovery
 - Product catalogue
 - Category filters
@@ -246,9 +240,6 @@ flowchart LR
 - Size and colour selection
 - Product search
 
-    </td>
-    <td width="50%" valign="top">
-
 ### 🔐 Authentication and access
 - Registration and login
 - JWT access tokens
@@ -256,11 +247,6 @@ flowchart LR
 - Redis-backed token invalidation
 - Protected routes
 - Admin role guard
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
 
 ### 🛒 Customer shopping
 - Persistent cart
@@ -270,9 +256,6 @@ flowchart LR
 - Order history
 - Order status tracking
 
-    </td>
-    <td width="50%" valign="top">
-
 ### ⚙️ Administration
 - Dashboard statistics
 - Product create, read, update and delete
@@ -280,10 +263,6 @@ flowchart LR
 - Order management
 - User management
 - Revenue analytics
-
-    </td>
-  </tr>
-</table>
 
 ---
 
@@ -375,11 +354,11 @@ ANVYRA/
 │
 ├── backend/                          # Spring Boot 3.5 / Java 21
 │   └── src/main/java/com/anvyra/
-│       ├── controller/               # 12 REST controllers
+│       ├── controller/               # REST controllers
 │       ├── service/                  # Application and business logic
-│       ├── repository/               # 12 JPA repositories
-│       ├── entity/                   # 11 JPA entities
-│       ├── dto/                      # 23 data transfer objects
+│       ├── repository/               # JPA repositories
+│       ├── entity/                   # JPA entities
+│       ├── dto/                      # Data transfer objects
 │       ├── security/                 # JWT and UserDetails
 │       ├── config/                   # CORS, Redis and security config
 │       └── exception/                # Global exception handling
@@ -451,7 +430,9 @@ echo "NEXT_PUBLIC_API_URL=http://localhost:8080/api" > .env.local
 
 npm install
 npm run dev
+```
 
+---
 
 ## 09 — Environment configuration
 
