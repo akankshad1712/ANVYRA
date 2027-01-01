@@ -60,8 +60,7 @@
 
 The project connects a **Next.js 16 / React 19** frontend to a **Java 21 / Spring Boot 3.5** backend. PostgreSQL provides relational persistence, while Redis supports caching and token-related operations. The frontend and backend are deployed separately using Vercel and Render.
 
-> **Build philosophy**  
-> Treat the storefront, API, authentication, data model and deployment setup as parts of one product—not as isolated demo components.
+
 
 ### Project snapshot
 
